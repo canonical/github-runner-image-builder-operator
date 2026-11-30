@@ -1,5 +1,5 @@
 ops ==3.10.0
-openstacksdk ==4.26.0
+openstacksdk ==4.10.0
 pydantic ==2.14.4
 tenacity ==9.2.1
 cosl ==1.12.1
