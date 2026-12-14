@@ -8,6 +8,13 @@
   "schedule": [
     "* * * * 0,6"
   ],
+  "packageRules": [
+    {
+      "description": "openstacksdk >=4.14 requires Python >=3.11; the charm and app run on Ubuntu 22.04 (Python 3.10).",
+      "matchPackageNames": ["openstacksdk"],
+      "allowedVersions": "<4.14"
+    }
+  ],
   "vulnerabilityAlerts": {
     "enabled": true
   }
