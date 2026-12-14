@@ -2,6 +2,14 @@
 
 # GitHub runner image builder operator
 
+> [!WARNING]
+> **Deprecated — development has stopped**
+>
+> Development of `github-runner-image-builder-operator` has stopped.
+> For the recommended GitHub runner solution, use `github-runner-garm`.
+> See [canonical/github-runner-operators](https://github.com/canonical/github-runner-operators)
+> for its source code.
+
 <!-- vale Canonical.007-Headings-sentence-case = YES -->
 <!-- Use this space for badges -->
 
