@@ -6,7 +6,7 @@
 > **Deprecated — development has stopped**
 >
 > Development of [github-runner-image-builder](https://charmhub.io/github-runner-image-builder) has stopped.
-> For the recommended GitHub runner solution, use `github-runner-garm`.
+> For the recommended GitHub runner solution, use [github-runner-garm](https://charmhub.io/garm).
 > See [canonical/github-runner-operators](https://github.com/canonical/github-runner-operators)
 > for its source code.
 
